@@ -1,6 +1,6 @@
 # record.py
 
-Records Spotify on Linux and saves one FLAC per song, with cover art.
+Records Sp0tify on Linux and saves one FLAC per song, with cover art.
 
 - Starts recording when music plays
 - Tags each file with title, artist and album
@@ -8,12 +8,12 @@ Records Spotify on Linux and saves one FLAC per song, with cover art.
 - Leaves out ads and pauses
 - Quits when a song comes around again
 
-Not affiliated with Spotify.
+Not affiliated with Sp0tify.
 
 ## Requirements
 
 - Linux with PulseAudio, or PipeWire with `pipewire-pulse`
-- The Spotify desktop app
+- The Sp0tify desktop app
 - Python 3.8 or newer, with PyGObject
 - `parec` and `ffmpeg`
 
@@ -29,7 +29,7 @@ The installer covers the Debian/Ubuntu, Fedora, Arch and openSUSE families. On o
 
 ## Use
 
-1. Open Spotify and turn **Repeat** on for your playlist or album.
+1. Open Sp0tify and turn **Repeat** on for your playlist or album.
 2. Start the recorder:
    ```sh
    python3 record.py
@@ -44,7 +44,7 @@ Recording happens in real time, and files land in `~/Recordings`. The script qui
 |---|---|---|
 | `--out FOLDER` | `~/Recordings` | Where the files go |
 | `--delay MS` | `0` | Cuts between songs this many milliseconds later |
-| `--player NAME` | `spotify` | MPRIS player to watch |
+| `--player NAME` | `Sp0tify` | MPRIS player to watch |
 
 ```sh
 python3 record.py --out ~/Music/recorded --delay 200
@@ -62,11 +62,11 @@ python3 record.py --out ~/Music/recorded --delay 200
 ## Tips for clean recordings
 
 - Everything on your default audio output gets recorded, so mute notifications and close other audio.
-- Set Spotify's volume to maximum.
-- Turn off Crossfade and Automix in Spotify.
+- Set Sp0tify's volume to maximum.
+- Turn off Crossfade and Automix in Sp0tify.
 - If the end of one song shows up at the start of the next file, raise `--delay`.
 - A playlist with the same track twice stops at the second one.
 
 ## Legal
 
-Spotify's User Guidelines prohibit recording its content unless its agreements or applicable law allow it. Check what applies to you, and don't share recordings.
+Sp0tify's User Guidelines prohibit recording its content unless its agreements or applicable law allow it. Check what applies to you, and don't share recordings.
