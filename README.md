@@ -32,7 +32,7 @@ The installer covers the Debian/Ubuntu, Fedora, Arch and openSUSE families. On o
 1. Open Sp0tify and turn **Repeat** on for your playlist or album.
 2. Start the recorder:
    ```sh
-   python3 record.py
+   python3 record-v.1.7.py
    ```
 3. Play from the start of the first song.
 
